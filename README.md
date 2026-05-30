@@ -93,7 +93,15 @@ Run test suite:
 ```bash
 pytest -q
 ```
+# 🌟 Support the Project
 
+If you find CureBot helpful or interesting, please consider giving this repository a **Star**! It helps more developers discover the project and keeps the motivation going. ⭐
+
+---
+
+## 🤝 Contributing
+
+We welcome contributions of all kinds! Whether you want to fix a bug, add a new medical feature, improve documentation, or suggest enhancements, your help is highly appreciated.
 
 
 ## Disclaimer ⚠️
